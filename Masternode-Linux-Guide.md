@@ -195,7 +195,7 @@ sudo ufw enable
 ````
 
 If you want to see the status of the firewall type the following command: 
-``sudo ufw status``
+````sudo ufw status````
 
 ## OPTIONAL – Multiple MN on one VPS (Beta) ADVANCE USERS
 AS user:  root you need to create a new user:
@@ -274,17 +274,16 @@ Enjoy
 
 ## Example Commands for Multiple nodes
 Replace **01** with whatever master node you need
-Example Commands	 description
+
 ````
 vantaurd -datadir=/home/vantaur/.vantaur01 -daemon           Start Damon for 01
 vantaurd -datadir=/home/vantaur/.vantaur**02** –daemon           Start Damon for 02 etc
-
-````
 vantaurd -datadir=/home/vantaur/.vantaur01 masternode status
 vantaurd -datadir=/home/vantaur/.vantaur**02** masternode status
 vantaurd -datadir=/home/vantaur/.vantaur01 getinfo 	Get Info
 watch vantaurd -datadir=/home/vantaur/.vantaur01 masternode status	Watch the MN status
 ````
+
 **``Ctrl C``** to exit
 
 On reboot for example you may have to start each daemon
@@ -293,6 +292,7 @@ On reboot for example you may have to start each daemon
 ### How to create Alias - Multiple MN 
 These will give you a shorthand for your commands for each MN
 1)edit Bash to add alias
+
 ````
 nano ~/.bashrc
 ````
