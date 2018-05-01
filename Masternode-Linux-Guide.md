@@ -82,7 +82,6 @@ s) 	nano ~/.Vantaur/Vantaur.conf
 ````           
 **(CASE SENSITIVE make sure V is CAPS)**
 
- 
 
 ### Add this to your Vantaur.conf  - Step S
 ````
@@ -126,7 +125,6 @@ your binary/executable to launch the daemon.
 
 It should say something like daemon running or started
  
-
 ### Cold Wallet (GUI- Windows etc) Setup Part 2
 3.	Click on Receive and create a New address for your MN (name it whatever you want i.e VTAR-01 or MN01
  
@@ -234,70 +232,91 @@ q) 	sudo cp vantaurd /usr/local/bin
 ````sudo mv vantaurd /usr/bin````
  
 ### For each Masternode loop through the following steps:
-Create New wallet MN Address (as per above steps) and send 50K to MN wait 15 Confirmations 
-Create New Masternode Genkey (as per above) for each Masternode
+- Create New wallet MN Address (as per above steps) and send 50K to MN wait 15 Confirmations 
+- Create New Masternode Genkey (as per above) for each Masternode
 
 Increment **.vantaur01** below for each Masternode i.e.  **.vantaur01** / .vantaur**02** / .vantaur**03**
+
 Do all the below steps for one MN, then repeat for each Masternode thereafter
 
-Step	Command to paste	Comment / example
-3	 mkdir /home/vantaur/.vantaur01
-	#create a directory in the vantaur user like this : 
-4	 vantaurd -datadir=/home/vantaur/.vantaur01 -daemon 	#start the daemon this creates the files in .vantaurxx
-vantaur/.vantaur01
-vantaur/.vantaur02 
-vantaur/.vantaur03 
-you may get a message unable to bind to 0.0.0.0. just ignore as we update Conf next step
-	 vantaurd -datadir=/home/vantaur/.vantaur01 stop	#stop the daemon 
-5	 nano ~/home/vantaur/.vantaur01/Vantaur.conf  	vantaur01/ Vantaur.conf       	.vantaur02/ Vantaur.conf       	.vantaur03/ 
-Vantaur.conf       
-	rpcuser=	MN01	MN02	MN03
-	rpcport	22812	22814	22816
-	masternodeprivkey= 	XXetc	YYetc	ZZetc
-	port=	22813	22815	22817
-	masternodeaddress=	YOURIP:22813	IP:22815	IP:22817
-	Everything Else in the vantuar.Conf should be as per the earlier part of this guide in STEP (S)
-6	vantaurd -datadir=/home/vantaur/.vantaur01 -daemon	 restart the daemon : 
-again do this for each  /.vantaur01, /.vantaur02
-7	 vantaurd -datadir=/home/vantaur/.vantaur01 getinfo 	#wait for sync ( check with and see the block info regarding your controller wallet...)
+| Step     | 	Command to paste     | Comment / example |   Mn02 | MN03  |
+| ------------- |:-------------:| -----:| ----------:| -----------:|
+|3 | mkdir /home/vantaur/.vantaur01  | create a directory in the vantaur user like this || |
+||| vantaur**01**|  .vantaur**02**  |.vantaur**02**|
+|4|/.vantaur**01** -daemon  |  start the daemon this creates the files in .vantaur**xx** | |
+||you may get a message unable to bind to 0.0.0.0. just ignore as we update Conf next step |
+| |  vantaurd -datadir=/home/vantaur/.vantaur**01** stop|#stop the daemon  | |
+|5 |nano ~/home/vantaur/.vantaur**01**/Vantaur.conf  |vantaur**01**/ Vantaur.conf|.vantaur**02**/ Vantaur.conf| .vantaur**03**/ Vantaur.conf |
+| |rpcuser= |MN01 |MN02 |MN03 |
+| |rpcport | 22812|22814 |22816|
+| | masternodeprivkey=| XXetc|XXetc |XXetc|
+| | port=| 22813| 22815|22817|
+| | masternodeaddress=|YOURIP:22813 |YOURIP:22815 |YOURIP:22817|
+|6|vantaurd -datadir=/home/vantaur/.vantaur01 -daemon|restart the daemon again do this for each  |/.vantaur**01**, /.vantaur**02**/ .vantaur**03** etc|
+|7|vantaurd -datadir=/home/vantaur/.vantaur**01** getinfo |Wait for sync ( check with and see the block info regarding your controller wallet...)|||
 
-Ensure you have added a firewall rule for each port you assign to a MN
-Back on windows update the masternode.conf file with a new entry for each masternode then open or restart the wallet go to Masternode Tab- My Masternode - Pressing Update so the newly entered MN appears in the masternode list
-On VPS / Windows Wallet
-VPS
- watch vantaurd -datadir=/home/vantaur/.vantaurXX masternode status 
+**Ensure you have added a firewall rule for each port you assign to a MN**
+
+### Back on windows
+Update the **``masternode.conf``** file with a new entry for **each masternode** then open or restart the wallet go to **``Masternode``** Tab- My Masternode - Pressing **``Update``** so the newly entered MN appears in the masternode list
+
+### On VPS / Windows Wallet
+**VPS**
+````watch vantaurd -datadir=/home/vantaur/.vantaurXX masternode status```` 
 this should return status 2 –
-Windows -  Start new Masternode
-Continue to watch for an update on the VPS which should now show status 9 -To cancel the watch Ctrl +C
+
+### Windows  -  Start new Masternode
+Continue to watch for an update on the VPS which should now show **status 9** -To cancel the watch **``Ctrl``** +**``C``**
+
 Repeat for each Masternode from STEP 3
+
 Enjoy
 
 Example Commands for Multiple nodes
 Replace 01 with whatever master node you need
 Example Commands	 description
-vantaurd -datadir=/home/vantaur/.vantaur01 -daemon 
-vantaurd -datadir=/home/vantaur/.vantaur02 –daemon
-vantaurd -datadir=/home/vantaur/.vantaur03 -daemon	Start Damon for 01
-Start Damon for 02
-Start Damon for 03
+````vantaurd -datadir=/home/vantaur/.vantaur01 -daemon       Start Damon for 01
+vantaurd -datadir=/home/vantaur/.vantaur02 –daemon           Start Damon for 02
+vantaurd -datadir=/home/vantaur/.vantaur03 -daemon	     Start Damon for 03
+````
 vantaurd -datadir=/home/vantaur/.vantaur01 masternode status
 vantaurd -datadir=/home/vantaur/.vantaur02 masternode status
-vantaurd -datadir=/home/vantaur/.vantaur03 masternode status	Get status
+vantaurd -datadir=/home/vantaur/.vantaur03 masternode status	
+````
+````
 vantaurd -datadir=/home/vantaur/.vantaur01 getinfo 	Get Info
-watch vantaurd -datadir=/home/vantaur/.vantaur01 masternode status	Watch the MN status
+````
+````
+watch vantaurd -datadir=/home/vantaur/.vantaur01 masternode status	Watch the MN status````
 Ctrl c to exit
 
 On reboot for example you may have to start each daemon
  
 
-You could create aliases for these to make it simpler
-This guide was updated by batfinksuperstar, if you spot anything that is confusing or notice any errors let me know and we will update.
+### How to create Alias - Multiple MN 
+These will give you a shorthand for your commands for each MN
+1)edit Bash to add alias
+````nano ~/.bashrc````
+2)add Alias to end of bash-page to end of file and add your alias
 
-Discord 	  https://discord.gg/wq52E2s
-Twitter:	  https://twitter.com/vantaur?lang=en
-Telegram: 	  https://t.me/VantaurNetwork
-Bitcointalk: 	 https://bitcointalk.org/index.php?topic=2914598.0
-Instagram:	 https://www.instagram.com/vantaur_crypto/?hl=en
-Facebook: 	 https://www.facebook.com/Vantaur-330663630788882/
+````
+alias vtar01_start="vantaurd -datadir=/home/vantaur/.vantaur01 -conf=/home/vantaur/.vantaur01/Vantaur.conf -daemon"
+alias vtar02_start="vantaurd -datadir=/home/vantaur/.vantaur02 -conf=/home/vantaur/.vantaur02/Vantaur.conf -daemon"
+````
+
+3)After editing Save and Close nano (**``ctrl X -> Y``** to save)
+````source .bashrc````
+you should be able to use the alias vtar01_start / vtar02_start etc
+
+This guide was updated by batfinksuperstar, if you spot anything that is confusing or notice any errors let me know and we will update.
+- @batfinksuperstar  VTAR VSA6dqeUPjLiJxJNFspPxjAVPNB6FNx5re
+- @VtarLeadershipteam VTAR VGpaRzedajNxLGZFfkGhrKLRvmhjSpEMpx
+
+- Discord 	  https://discord.gg/wq52E2s
+- Twitter:	  https://twitter.com/vantaur?lang=en
+- Telegram: 	  https://t.me/VantaurNetwork
+- Bitcointalk: 	 https://bitcointalk.org/index.php?topic=2914598.0
+- Instagram:	 https://www.instagram.com/vantaur_crypto/?hl=en
+- Facebook: 	 https://www.facebook.com/Vantaur-330663630788882/
 
  
