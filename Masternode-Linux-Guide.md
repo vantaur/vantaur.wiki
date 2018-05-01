@@ -309,10 +309,8 @@ alias vtar02_start="vantaurd -datadir=/home/vantaur/.vantaur02 -conf=/home/vanta
 ````source .bashrc````
 you should be able to use the alias vtar01_start / vtar02_start etc
 
-This guide was updated by batfinksuperstar, if you spot anything that is confusing or notice any errors let me know and we will update.
-- @batfinksuperstar  VTAR VSA6dqeUPjLiJxJNFspPxjAVPNB6FNx5re
-- @VtarLeadershipteam VTAR VGpaRzedajNxLGZFfkGhrKLRvmhjSpEMpx
 
+### Channels
 - Discord 	  https://discord.gg/wq52E2s
 - Twitter:	  https://twitter.com/vantaur?lang=en
 - Telegram: 	  https://t.me/VantaurNetwork
@@ -320,4 +318,11 @@ This guide was updated by batfinksuperstar, if you spot anything that is confusi
 - Instagram:	 https://www.instagram.com/vantaur_crypto/?hl=en
 - Facebook: 	 https://www.facebook.com/Vantaur-330663630788882/
 
- 
+
+###  If this guide helped you feel free to Tip here
+|To|VTAR Address|
+|--|--||
+|@batfinksuperstar  |VSA6dqeUPjLiJxJNFspPxjAVPNB6FNx5re|
+|@VtarLeadershipteam |VGpaRzedajNxLGZFfkGhrKLRvmhjSpEMpx|
+
+This guide was updated by batfinksuperstar, if you spot anything that is confusing or notice any errors let me know and we will update.
