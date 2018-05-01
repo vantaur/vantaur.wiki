@@ -272,23 +272,20 @@ Repeat for each Masternode from STEP 3
 
 Enjoy
 
-Example Commands for Multiple nodes
-Replace 01 with whatever master node you need
+## Example Commands for Multiple nodes
+Replace **01** with whatever master node you need
 Example Commands	 description
-````vantaurd -datadir=/home/vantaur/.vantaur01 -daemon       Start Damon for 01
-vantaurd -datadir=/home/vantaur/.vantaur02 –daemon           Start Damon for 02
-vantaurd -datadir=/home/vantaur/.vantaur03 -daemon	     Start Damon for 03
+````
+vantaurd -datadir=/home/vantaur/.vantaur01 -daemon           Start Damon for 01
+vantaurd -datadir=/home/vantaur/.vantaur**02** –daemon           Start Damon for 02 etc
+
 ````
 vantaurd -datadir=/home/vantaur/.vantaur01 masternode status
-vantaurd -datadir=/home/vantaur/.vantaur02 masternode status
-vantaurd -datadir=/home/vantaur/.vantaur03 masternode status	
-````
-````
+vantaurd -datadir=/home/vantaur/.vantaur**02** masternode status
 vantaurd -datadir=/home/vantaur/.vantaur01 getinfo 	Get Info
+watch vantaurd -datadir=/home/vantaur/.vantaur01 masternode status	Watch the MN status
 ````
-````
-watch vantaurd -datadir=/home/vantaur/.vantaur01 masternode status	Watch the MN status````
-Ctrl c to exit
+**``Ctrl C``** to exit
 
 On reboot for example you may have to start each daemon
  
@@ -296,7 +293,9 @@ On reboot for example you may have to start each daemon
 ### How to create Alias - Multiple MN 
 These will give you a shorthand for your commands for each MN
 1)edit Bash to add alias
-````nano ~/.bashrc````
+````
+nano ~/.bashrc
+````
 2)add Alias to end of bash-page to end of file and add your alias
 
 ````
