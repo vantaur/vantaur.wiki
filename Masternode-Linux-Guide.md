@@ -277,9 +277,11 @@ Replace **01** with whatever master node you need
 
 ````
 vantaurd -datadir=/home/vantaur/.vantaur01 -daemon           Start Damon for 01
-vantaurd -datadir=/home/vantaur/.vantaur**02** –daemon           Start Damon for 02 etc
+vantaurd -datadir=/home/vantaur/.vantaur02 –daemon           Start Damon for 02 etc
+
 vantaurd -datadir=/home/vantaur/.vantaur01 masternode status
-vantaurd -datadir=/home/vantaur/.vantaur**02** masternode status
+vantaurd -datadir=/home/vantaur/.vantaur02 masternode status
+
 vantaurd -datadir=/home/vantaur/.vantaur01 getinfo 	Get Info
 watch vantaurd -datadir=/home/vantaur/.vantaur01 masternode status	Watch the MN status
 ````
