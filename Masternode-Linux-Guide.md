@@ -71,7 +71,7 @@ m) 	cd vantaur
 n) 	cd src 
 o) 	make -f makefile.unix
 ```` 
-**Stop O will take a while 10-30mins**
+**Step O will take a while 10-30mins**
 
 If you get an error at the end most likely you either haven’t installed the above correctly or forget to set up the swap file
 ````
