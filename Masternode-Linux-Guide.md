@@ -319,10 +319,10 @@ you should be able to use the alias vtar01_start / vtar02_start etc
 - Facebook: 	 https://www.facebook.com/Vantaur-330663630788882/
 
 
-###  If this guide helped you feel free to Tip here
+**If this guide helped you feel free to Tip here**
 |To|VTAR Address|
-|--|--||
+|--|--|
 |@batfinksuperstar  |VSA6dqeUPjLiJxJNFspPxjAVPNB6FNx5re|
 |@VtarLeadershipteam |VGpaRzedajNxLGZFfkGhrKLRvmhjSpEMpx|
 
-This guide was updated by batfinksuperstar, if you spot anything that is confusing or notice any errors let me know and we will update.
+This guide was created by @batfinksuperstar #7237 (DiscordID), if you spot anything that is confusing or notice any errors let me know and we will update.
