@@ -35,7 +35,10 @@ Learn more here https://goo.gl/iYY7H9
 ## Cold Wallet (GUI- Windows etc) Setup
 ### Open your wallet on your desktop. 
 - Click **``Settings``** -> **``Options``** -> **``Display``** 
-- Check **``Enable coin control features``** Press **``Ok``** (you will need to restart the wallet) 
+- Check **``Enable coin control features``** Press **``Ok``** (you will need to restart the wallet)
+
+![](https://image.ibb.co/h0D8Yn/Vtar_Coin_Control.gif)
+ 
 
 ### Create Private Key
 Go to the **``Tools``** -> **``Debug console``** type:
@@ -130,7 +133,8 @@ It should say something like daemon running or started
 Unlock your wallet if you have encrypted it and uncheck just for staking
 
 Now send yourself **EXACTLY 50,000 VTAR** in one transaction to your newly created MN address **(no more or less)** otherwise the masternode will not function and you will receive a “Could not find suitable coins” error
- 
+
+![](https://image.ibb.co/fgtQDn/Vtar_Send50_K.gif)
 
 After sending and waiting for 15 confirmations, go to 
 **``HELP``** ->  **``DEBUG WINDOW``** -> **``CONSOLE``**
