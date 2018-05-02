@@ -47,8 +47,7 @@ This is your private key; you will need to enter the same key on your VPS’s **
 
 
 ### VPS Setup
-1.	Log into your VPS (we recommend using Putty) these guides might help
-![Vultr](https://goo.gl/PE3GpG)                      ![DO](https://goo.gl/3AySme)
+1.	Log into your VPS (we recommend using Putty)
 
 ### Install the dependencies required to build Vantaur:
 If you want to set up your VPS for multiple Masternodes see bottom section of guide (ADVANCE USERS)
@@ -71,7 +70,7 @@ m) 	cd vantaur
 n) 	cd src 
 o) 	make -f makefile.unix
 ```` 
-**Step O will take a while 10-30mins**
+**Step O)**``make -f makefile.unix``**  will take a while 10-30mins**
 
 If you get an error at the end most likely you either haven’t installed the above correctly or forget to set up the swap file
 ````
@@ -305,7 +304,7 @@ alias vtar01_start="vantaurd -datadir=/home/vantaur/.vantaur01 -conf=/home/vanta
 alias vtar02_start="vantaurd -datadir=/home/vantaur/.vantaur02 -conf=/home/vantaur/.vantaur02/Vantaur.conf -daemon"
 ````
 
-3)After editing Save and Close nano (**``ctrl X -> Y``** to save)
+3)After editing **Save** and **Close** nano (**``ctrl X -> Y``**)
 ````source .bashrc````
 you should be able to use the alias vtar01_start / vtar02_start etc
 
@@ -320,6 +319,7 @@ you should be able to use the alias vtar01_start / vtar02_start etc
 
 
 **If this guide helped you feel free to Tip here**
+
 |To|VTAR Address|
 |--|--|
 |@batfinksuperstar  |VSA6dqeUPjLiJxJNFspPxjAVPNB6FNx5re|
