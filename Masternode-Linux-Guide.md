@@ -1,3 +1,5 @@
+![](https://image.ibb.co/mUG2tn/728_x_90.jpg)
+
 # Hot wallet (Ubuntu 16.04) / Coldwallet (Windows GUI)
 
 
