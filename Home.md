@@ -1,3 +1,5 @@
+![](https://image.ibb.co/mUG2tn/728_x_90.jpg)
+
 # Welcome to the Vantaur wiki!
 
 - [Masternode Linux Guide](Masternode-Linux-Guide)
