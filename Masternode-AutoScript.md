@@ -56,8 +56,8 @@ You should see a long key that looks like:
 
 This is your private key; you will need to enter the same key on your VPS’s **Vantaur.conf** file later.  
 
-## Click on Receive and create a New address for your MN (name it whatever you want i.e VTAR-01 or MN01
-##  
+### Send the Collateral
+Click on Receive and create a New address for your MN (name it whatever you want i.e VTAR-01 or MN01
 Unlock your wallet if you have encrypted it and uncheck just for staking
 
 Now send yourself **EXACTLY 50,000 VTAR** in one transaction to your newly created MN address **(no more or less)** otherwise the masternode will not function and you will receive a “Could not find suitable coins” error
@@ -73,7 +73,7 @@ Type: 	````masternode outputs````
   "wrfdPmW6XTWvTFENuZgH5MRHvdzhsrbNJs7Upq3hdKWjqF3rN" : "1"
 }
 ````
-(this is the **Transaction ID** or **TXHASH** for the 50K VTAR you sent, if you have multiple MN that are unlocked you will see multiple entries here so make sure you get the correct ID
+(this is the **Transaction ID** or **TXHASH** for the 50K VTAR you sent, if you have multiple MN that are unlocked you will see multiple entries here so make sure you get the correct ID or Lock the MN's before doing this
 
 
 
