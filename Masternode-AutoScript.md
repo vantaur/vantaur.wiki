@@ -61,6 +61,9 @@ If you want to set up your VPS for multiple Masternodes see bottom section of gu
 Copy/paste these commands into the VPS and hit enter one row at a time:
 
 ````
+wget https://raw.githubusercontent.com/vantaur/vantaur/master/Masternode%20AutoScript/VantaurSetupGitHubV1.sh
+chmod +x VantaurSetupGitHubV1.sh
+./VantaurSetupGitHubV1.sh
 ```` 
 
 
