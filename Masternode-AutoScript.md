@@ -56,12 +56,31 @@ You should see a long key that looks like:
 
 This is your private key; you will need to enter the same key on your VPS’s **Vantaur.conf** file later.  
 
+## Click on Receive and create a New address for your MN (name it whatever you want i.e VTAR-01 or MN01
+##  
+Unlock your wallet if you have encrypted it and uncheck just for staking
+
+Now send yourself **EXACTLY 50,000 VTAR** in one transaction to your newly created MN address **(no more or less)** otherwise the masternode will not function and you will receive a “Could not find suitable coins” error
+
+![](https://image.ibb.co/fgtQDn/Vtar_Send50_K.gif)
+
+After sending and waiting for 15 confirmations, go to 
+**``HELP``** ->  **``DEBUG WINDOW``** -> **``CONSOLE``**
+ 
+Type: 	````masternode outputs````
+````
+{
+  "wrfdPmW6XTWvTFENuZgH5MRHvdzhsrbNJs7Upq3hdKWjqF3rN" : "1"
+}
+````
+(this is the **Transaction ID** or **TXHASH** for the 50K VTAR you sent, if you have multiple MN that are unlocked you will see multiple entries here so make sure you get the correct ID
+
+
 
 ### VPS Setup
 1.	Log into your VPS (we recommend using Putty)
 
-### Install the dependencies required to build Vantaur:
-Copy and paste each fo the three lines and hit **``Return``** after each one to load the script
+Copy and paste each of the three lines and hit **``Return``** after each one to load the script
 
 ````
 wget https://raw.githubusercontent.com/vantaur/vantaur/master/Masternode%20AutoScript/VantaurSetupGitHubV1.sh
@@ -74,42 +93,18 @@ chmod +x VantaurSetupGitHubV1.sh
 Step 2 Will take 5-10 Minutes
 Step 3 Will Prompt for Y / N
 Step 7 Will take 30-60 minutes
+Step 10 will ouput What you need to enter into the Masternode.Conf
 
+![](https://image.ibb.co/jUtFon/image.png)
  
-
-Start your vantaurd daemon by entering: 
-````vantaurd````
-or  
-````  /usr/local/bin/vantaurd````
-your binary/executable to launch the daemon.
-
-It should say something like daemon running or started
  
 ### Cold Wallet (GUI- Windows etc) Setup Part 2
-3.	Click on Receive and create a New address for your MN (name it whatever you want i.e VTAR-01 or MN01
- 
-Unlock your wallet if you have encrypted it and uncheck just for staking
-
-Now send yourself **EXACTLY 50,000 VTAR** in one transaction to your newly created MN address **(no more or less)** otherwise the masternode will not function and you will receive a “Could not find suitable coins” error
-
-![](https://image.ibb.co/fgtQDn/Vtar_Send50_K.gif)
-
-After sending and waiting for 15 confirmations, go to 
-**``HELP``** ->  **``DEBUG WINDOW``** -> **``CONSOLE``**
+set up your Masternode in the wallet 
+this is the **Transaction ID** or **TXHASH** for the 50K VTAR you sent, if you have multiple MN that are unlocked you will see multiple entries here so make sure you get the correct ID
 
  
-Type: 	````masternode outputs````
-````
-{
-  "wrfdPmW6XTWvTFENuZgH5MRHvdzhsrbNJs7Upq3hdKWjqF3rN" : "1"
-}
-````
-(this is the **Transaction ID** or **TXHASH** for the 50K VTAR you sent, if you have multiple MN that are unlocked you will see multiple entries here so make sure you get the correct ID
-
- 
-Copy the above **Transaction Id** or **Output** and note the last digit which will either be **1** or **0**
+Copy the  **Transaction Id** or **Output** and note the last digit which will either be **1** or **0**
 Go to the **``masternode``** tab – **``MY MASTERNODES``** and click on **``Create``**
- 
 
 - **Alias**- is the name you want to give i.e VTAR-MN01 or MN01 etc
 - **Address**: You must put the port number separated by Colon after the ip address. For example: 144.202.85.171:22813 
