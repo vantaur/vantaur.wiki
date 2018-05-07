@@ -9,15 +9,16 @@ The script installs and configures everything related to the masternode on your 
 **Create MN** - Asks you if you want to create a Masternode
 -**Provide Private Key** - This will update the Configuration wile with your Private Key
 
--Step 01) **Ubuntu version 16.04** - This will check you are running required version of Ubuntu
--Step 02) **Update and Upgrade** - script will run ``apt-get update`` and ``apt-get upgrade`` so your VPS is up to date.
--Step 03) **Setup SWAP (Optional)** - if you have a VPS with only 1GB or ram, you will need to add some swap space so the script can compile the wallet.
--Step 05) **Install Firewall** - firewall will be enabled and all the ports needed will be opened.
--Step 06) **Install Dependencies** - install the required dependencies
--Step 07) **Compile Wallet** - the script will clone the **VTAR** github repo, compile the wallet and add it to ``usr/bin``.
--Step 08) **Cot** - configure the 
--Step 09) **Co** - configure the 
--Step 10) **Co** - configure the   
+- Step 01) **Ubuntu version 16.04** - This will check you are running required version of Ubuntu
+- Step 02) **Update and Upgrade** - script will run ``apt-get update`` and ``apt-get upgrade`` so your VPS is up to date.
+- Step 03) **Setup SWAP (Optional)** - if you have a VPS with only 1GB or ram, you will need to add some swap space so the script can compile the wallet.
+- Step 04) **Install Fail2Ban** - ban hosts that cause multiple authentication errors 
+- Step 05) **Install Firewall** - firewall will be enabled and all the ports needed will be opened.
+- Step 06) **Install Dependencies** - install the required dependencies
+- Step 07) **Compile Wallet** - the script will clone the **VTAR** github repo, compile the wallet and add it to ``usr/bin``.
+- Step 08) 
+- Step 09) **Configure** - configure the 
+- Step 10) **start Wallet Daemon** - configure the   
 
 
 ## Getting started
@@ -45,12 +46,14 @@ You need **50,000 VTAR** plus fee for each Masternode so make sure you have a 50
 ![](https://image.ibb.co/h0D8Yn/Vtar_Coin_Control.gif)
  
 
-### Create Private Key
+### Create Private Key Required for Auto Script
 Go to the **``Tools``** -> **``Debug console``** type:
 ````masternode genkey ````
 You should see a long key that looks like:
      ```` 69FMgZsLHAnoBRgyLj8UJjRSre4xMQRKKKCoccNXBVxy66LVUyA ````
+
 ![](https://image.ibb.co/fLsuES/VTARGENKEY.png)
+
 This is your private key; you will need to enter the same key on your VPS’s **Vantaur.conf** file later.  
 
 
@@ -67,42 +70,12 @@ chmod +x VantaurSetupGitHubV1.sh
 ```` 
 ![](https://image.ibb.co/b0nrTn/VTARStart_Script.gif)
 
-### You will be promoted to paste in your Private Key to set up you Masternode
+### Follow the prompts - 
+Step 2 Will take 5-10 Minutes
+Step 3 Will Prompt for Y / N
+Step 7 Will take 30-60 minutes
 
-
-### Add this to your Vantaur.conf  - Step S
-````
-rpcuser=#PUTANYTHING 
-rpcpassword=#PUTYOU PSWDNOSPECIALCHARACTERS
-rpcport=22812 
-server=1
-listen=1
-daemon=1 
-port=22813
-masternode=1
-masternodeaddr=XX.XXX.XX.XXX:22813       (YOUR VPS IPADDRESS:PORT)
-masternodeprivkey= YOUR PRIVKEYthatyougeneratedabove
-addnode=207.148.23.182:22813
-addnode=77.81.234.75:22813 
-addnode=192.241.150.123:22813 
-addnode=173.249.16.205:22813 
-addnode=109.248.46.51:22813 
-addnode=115.68.47.154:22813 
-addnode=207.148.73.10:22813 
-addnode=23.95.225.157:22813 
-addnode=199.247.12.232:22813 
-addnode=107.191.46.142:22813 
-addnode=18.217.39.237:22813 
-addnode=144.202.100.22:22813 
-addnode=172.245.110.133:22813 
-addnode=74.208.42.84:22813 
-addnode=81.106.11.162:22813 
-addnode=18.220.100.254:22813 
-addnode=77.220.214.216:22813 
-addnode=172.245.79.185:22813
-````
-
-Press **``Ctrl-X``** > Type **``Y``& > Press **``[ENTER]``** - to save your Vantaur.Conf file. 
+ 
 
 Start your vantaurd daemon by entering: 
 ````vantaurd````
@@ -126,7 +99,6 @@ After sending and waiting for 15 confirmations, go to
 
  
 Type: 	````masternode outputs````
-
 ````
 {
   "wrfdPmW6XTWvTFENuZgH5MRHvdzhsrbNJs7Upq3hdKWjqF3rN" : "1"
