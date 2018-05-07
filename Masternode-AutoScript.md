@@ -16,9 +16,9 @@ The script installs and configures everything related to the masternode on your 
 - Step 05) **Install Firewall** - firewall will be enabled and all the ports needed will be opened.
 - Step 06) **Install Dependencies** - install the required dependencies
 - Step 07) **Compile Wallet** - the script will clone the **VTAR** github repo, compile the wallet and add it to ``usr/bin``.
-- Step 08) 
-- Step 09) **Configure** - configure the 
-- Step 10) **start Wallet Daemon** - configure the   
+- Step 08) **Install the Wallet** - Install the wallet
+- Step 09) **Configure Wallet** -  Configure the wallet and Conf file
+- Step 10) **Start Wallet Daemon** - Start the wallet and output Detials for Masternode setup 
 
 
 ## Getting started
