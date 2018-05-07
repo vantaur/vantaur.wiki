@@ -1,1 +1,1 @@
-![](https://image.ibb.co/hU0QeS/VTAR_160_x_600_Banner.png)
+![](https://image.ibb.co/cciUg7/VTAR_160_x_600_Banner_Grey.png)
