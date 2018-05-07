@@ -48,8 +48,8 @@ You need **50,000 VTAR** plus fee for each Masternode so make sure you have a 50
 Go to the **``Tools``** -> **``Debug console``** type:
 ````masternode genkey ````
 You should see a long key that looks like:
-     ```` 123fjsadfkJKLF4sBGLALQZE1Yc1K64xiqgX37t9428HJF ````
-
+     ```` 69FMgZsLHAnoBRgyLj8UJjRSre4xMQRKKKCoccNXBVxy66LVUyA ````
+![](https://image.ibb.co/fLsuES/VTARGENKEY.png)
 This is your private key; you will need to enter the same key on your VPS’s **Vantaur.conf** file later.  
 
 
