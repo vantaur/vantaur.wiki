@@ -3,6 +3,7 @@
 # Welcome to the Vantaur wiki!
 
 - [Masternode Linux Guide](Masternode-Linux-Guide)
+- [Masternode AutoScript Guide (NOT COMPLETE)](Masternode-AutoScript)
 
 |Name: |Vantaur|
 |------|-----|
@@ -14,4 +15,4 @@
 |Masternode Collateral: |50,000 VTAR|
 |MN Payment Enforcement: |After 1000 blocks|
 |MN Maturity Period: |24 hours|
-|remine: |0.5% (will be used for exchanges, bounties,  etc.)|
+|premine: |Lost|
