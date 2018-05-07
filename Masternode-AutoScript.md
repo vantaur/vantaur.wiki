@@ -1,8 +1,6 @@
 ![](https://image.ibb.co/mUG2tn/728_x_90.jpg)
 
-# **WORK IN PROGRESS NOT COMPLETE**
-
-# Hot wallet (Ubuntu 16.04) / Coldwallet (Windows GUI)
+# Hot wallet (Ubuntu 16.04) / Coldwallet (Windows GUI) AUTO SETUP
 
 ## What does the script do ?
 The script installs and configures everything related to the masternode on your **Linux VPS** saving you time. The following steps are done by the script:
