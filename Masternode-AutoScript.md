@@ -5,18 +5,19 @@
 # Hot wallet (Ubuntu 16.04) / Coldwallet (Windows GUI)
 
 ## What does the script do ?
-The script installs and configures everything related to the msternode on your **Linux VPS** saving you time. The following steps are done by the script:
+The script installs and configures everything related to the masternode on your **Linux VPS** saving you time. The following steps are done by the script:
+**Create MN** - Asks you if you want to create a Masternode
+-**Provide Private Key** - This will update the Configuration wile with your Private Key
 
-- **Resolves VPS Ip Address** - it will try to get the ip address automatically and if it can't for any reason it will ask the user to input it manually
-- **Update and Upgrade** - script will run ``apt-get update`` and ``apt-get upgrade`` so your VPS is up to date.
-- **Setup SWAP (Optional)** - if you have a VPS with only 1GB or ram, you will need to add some swap space so the script can compile the wallet.
-- **Install Fail2Ban** - ban hosts that cause multiple authentication errors 
-- **Install Firewall** - firewall will be enabled and all the ports needed will be opened.
-- **Install Dependecies** - install the required dependencies
-- **Install Wallet** - the script will clone the **VTAR** github repo, compile the wallet and add it to ``usr/bin``.
-- **Configure Wallet** - configure the wallet by adding everything you need in the config file and giving you the necessary info for you windows part of the setup
-- **Reboot friendly** - you can always reboot the **VPS** and everything will start back automatically
-  
+-Step 01) **Ubuntu version 16.04** - This will check you are running required version of Ubuntu
+-Step 02) **Update and Upgrade** - script will run ``apt-get update`` and ``apt-get upgrade`` so your VPS is up to date.
+-Step 03) **Setup SWAP (Optional)** - if you have a VPS with only 1GB or ram, you will need to add some swap space so the script can compile the wallet.
+-Step 05) **Install Firewall** - firewall will be enabled and all the ports needed will be opened.
+-Step 06) **Install Dependencies** - install the required dependencies
+-Step 07) **Compile Wallet** - the script will clone the **VTAR** github repo, compile the wallet and add it to ``usr/bin``.
+-Step 08) **Cot** - configure the 
+-Step 09) **Co** - configure the 
+-Step 10) **Co** - configure the   
 
 
 ## Getting started
@@ -57,14 +58,16 @@ This is your private key; you will need to enter the same key on your VPS’s **
 1.	Log into your VPS (we recommend using Putty)
 
 ### Install the dependencies required to build Vantaur:
-If you want to set up your VPS for multiple Masternodes see bottom section of guide (ADVANCE USERS)
-Copy/paste these commands into the VPS and hit enter one row at a time:
+Copy and paste each fo the three lines and hit **``Return``** after each one to load the script
 
 ````
 wget https://raw.githubusercontent.com/vantaur/vantaur/master/Masternode%20AutoScript/VantaurSetupGitHubV1.sh
 chmod +x VantaurSetupGitHubV1.sh
 ./VantaurSetupGitHubV1.sh
 ```` 
+![](https://image.ibb.co/b0nrTn/VTARStart_Script.gif)
+
+### You will be promoted to paste in your Private Key to set up you Masternode
 
 
 ### Add this to your Vantaur.conf  - Step S
