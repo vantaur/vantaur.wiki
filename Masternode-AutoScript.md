@@ -10,13 +10,12 @@ The script installs and configures everything related to the masternode on your 
 - Step 01) **Ubuntu version 16.04** - This will check you are running required version of Ubuntu
 - Step 02) **Update and Upgrade** - script will run ``apt-get update`` and ``apt-get upgrade`` so your VPS is up to date.
 - Step 03) **Setup SWAP (Optional)** - if you have a VPS with only 1GB or ram, you will need to add some swap space so the script can compile the wallet.
-- Step 04) **Install Fail2Ban** - ban hosts that cause multiple authentication errors 
-- Step 05) **Install Firewall** - firewall will be enabled and all the ports needed will be opened.
-- Step 06) **Install Dependencies** - install the required dependencies
-- Step 07) **Compile Wallet** - the script will clone the **VTAR** github repo, compile the wallet and add it to ``usr/bin``.
-- Step 08) **Install the Wallet** - Install the wallet
-- Step 09) **Configure Wallet** -  Configure the wallet and Conf file
-- Step 10) **Start Wallet Daemon** - Start the wallet and output Detials for Masternode setup 
+- Step 04) **Install Firewall** - firewall will be enabled and all the ports needed will be opened.
+- Step 05) **Install Dependencies** - install the required dependencies
+- Step 06) **Compile Wallet** - the script will clone the **VTAR** github repo, compile the wallet and add it to ``usr/bin``.
+- Step 07) **Install the Wallet** - Install the wallet
+- Step 08) **Configure Wallet** -  Configure the wallet and Conf file
+- Step 9) **Start Wallet Daemon** - Start the wallet and output Detials for Masternode setup 
 
 
 ## Getting started
@@ -74,7 +73,6 @@ Type: 	````masternode outputs````
 (this is the **Transaction ID** or **TXHASH** for the 50K VTAR you sent, if you have multiple MN that are unlocked you will see multiple entries here so make sure you get the correct ID or Lock the MN's before doing this
 
 
-
 ### VPS Setup
 1.	Log into your VPS (we recommend using Putty)
 
@@ -121,34 +119,7 @@ On your VPS (Ubuntu server) you can type:
 **vantaurd masternode debug** 
 If it says: **“masternode started remotely”** then it was successful. 
 
-Your **first rewards can take between 2/3 days (from last Start)** but as long as Masternode is running (Keep an eye) you should be good. If you restart it will be another 2/3 days for a reward
-
-## OPTIONAL – SETUP FIREWALL 
-Ubuntu 16.04 servers can use the UFW firewall to make sure only connections to certain services are allowed. We can set up a basic firewall very easily. 
-
-Check if the firewall is installed and enabled:
-**``sudo ufw status``**
-Then disable the firewall for further setup: 
-**``sudo ufw disable``**
-Let’s allow all needed ports:
-````
-sudo ufw default allow outgoing
-sudo ufw default deny incoming 
-sudo ufw allow openssh 
-sudo ufw allow ssh/tcp 
-sudo ufw limit ssh/tcp 
-sudo ufw allow 22812/tcp      	  #RPC port
-sudo ufw allow 22813/tcp     	  #For single MN on one VPS
-sudo ufw allow 22814/tcp  	  #For multiple MN – each new MN needs new port
-sudo ufw allow 22815/tcp   	  #For multiple MN – each new MN needs new port
-sudo ufw allow 22816/tcp 	  #For multiple MN – each new MN needs new port
-sudo ufw allow 22817/tcp   	  #For multiple MN – each new MN needs new port
-sudo ufw allow 228XX/tcp   	  #Keep incrementing for each MN as you need 
-sudo ufw enable
-````
-
-If you want to see the status of the firewall type the following command: 
-````sudo ufw status````
+Your **first rewards can take between 3/4 days (from last Start)** but as long as Masternode is running (Keep an eye) you should be good. If you restart it will be another 2/3 days for a reward
 
 ### Channels
 - Discord 	  https://discord.gg/wq52E2s
