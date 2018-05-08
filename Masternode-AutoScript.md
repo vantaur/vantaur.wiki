@@ -15,7 +15,7 @@ The script installs and configures everything related to the masternode on your 
 - Step 06) **Compile Wallet** - the script will clone the **VTAR** github repo, compile the wallet and add it to ``usr/bin``.
 - Step 07) **Install the Wallet** - Install the wallet
 - Step 08) **Configure Wallet** -  Configure the wallet and Conf file
-- Step 9) **Start Wallet Daemon** - Start the wallet and output Detials for Masternode setup 
+- Step 09) **Start Wallet Daemon** - Start the wallet and output Detials for Masternode setup 
 
 
 ## Getting started
