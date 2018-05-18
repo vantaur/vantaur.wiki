@@ -3,7 +3,7 @@
 # Welcome to the Vantaur wiki!
 
 - [Masternode Linux Guide](Masternode-Linux-Guide)
-- [Masternode AutoScript Guide (NOT COMPLETE)](Masternode-AutoScript)
+- [Masternode AutoScript Guide](Masternode-AutoScript)
 
 |Name: |Vantaur|
 |------|-----|
